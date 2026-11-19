@@ -32,6 +32,7 @@ tools:
 - name: pizzly
   owner: iuc
   revisions:
+  - 59bdee6f554c
   - 91ef4a171202
   - f7556cfa4047
   tool_panel_section_label: RNA Analysis
@@ -180,6 +181,7 @@ tools:
   - 1ee282794de3
   - 654b3a274ed5
   - 6b865dde1baa
+  - dbd2e239117c
   tool_panel_section_label: FASTA/FASTQ
 - name: add_value
   owner: devteam
@@ -309,7 +311,7 @@ tools:
 - name: collection_column_join
   owner: iuc
   revisions:
-  - 3ddd99c7efee
+  - 4b00d89e8690
   - 9c8536c7ed42
   - dfde09461b1e
   tool_panel_section_label: Join, Subtract and Group
@@ -395,6 +397,7 @@ tools:
   - 5cc8e93ee98f
   - 80414c33a59a
   - 8dd8e89c0603
+  - c6e901032315
   - e1f5bdd8279c
   tool_panel_section_id: fetch_sequences___alignments
 - name: concat
@@ -465,6 +468,7 @@ tools:
 - name: fasta_nucleotide_color_plot
   owner: iuc
   revisions:
+  - 0c8cba9badcf
   - 980917b09eb8
   - e4b5401adcec
   tool_panel_section_label: Graph/Display Data
@@ -487,6 +491,7 @@ tools:
   - 9de82b4963e6
   - ca2def38369c
   - dba3c47e1798
+  - eb55da80c5e2
   - edb534491f92
   - fa30df9b79c2
   - fd5dbf0f732e
@@ -613,7 +618,7 @@ tools:
   revisions:
   - 01f5d04846c4
   - 40b8472e91ca
-  - 613c75eee7bd
+  - 5275798cf013
   - c1a9a297ba8b
   - c5209f38700d
   - d7a6ea1e3b9d
@@ -681,6 +686,7 @@ tools:
 - name: vsearch
   owner: iuc
   revisions:
+  - 010235ce52d2
   - 576963db5f1b
   - 9495df9dd6ef
   - b3c7199d8786
@@ -693,6 +699,7 @@ tools:
   - 8c6433857aa8
   - a4970dfc331c
   - b86562b4f3fd
+  - d4ae72d26aec
   - dbe616d126b1
   tool_panel_section_label: Metagenomic Analysis
 - name: khmer_filter_below_abundance_cutoff
@@ -701,6 +708,7 @@ tools:
   - 00f7064c564b
   - 19607c740d19
   - 569001af897d
+  - 698a05471529
   - bf716cfc3225
   - d9cc87dfec6e
   tool_panel_section_label: Metagenomic Analysis
@@ -710,6 +718,7 @@ tools:
   - 1061711538c6
   - 2c763fb18010
   - 518ba4a77274
+  - 78ad71f8eca0
   - 7d8138b4a593
   - adb3dd5a899f
   tool_panel_section_label: Metagenomic Analysis
@@ -719,12 +728,14 @@ tools:
   - 5a97c5bbd51e
   - 7624945cacd3
   - a02efb62565b
+  - dea68ccbaaa4
   - e0de12ae3fc2
   - e699e2747356
   tool_panel_section_label: Metagenomic Analysis
 - name: khmer_count_median
   owner: iuc
   revisions:
+  - 3d3a5a25327d
   - 570505540a7b
   - 5efc5f21d0c1
   - 77410799e8e9
@@ -735,6 +746,7 @@ tools:
   owner: iuc
   revisions:
   - 5a0fa29951ae
+  - 6bae4a2f6d31
   - 766ec3dad7ff
   - 8388fe31d604
   - c393687bd857
@@ -745,6 +757,7 @@ tools:
   revisions:
   - 4d23ab83ea29
   - 557cc16931f4
+  - 8c2960737cd6
   - b1fe2ef3d244
   - bfd859f04a89
   - f0290a079720
@@ -757,6 +770,7 @@ tools:
   - 55109291a355
   - 65b382bf9b7c
   - 792d520ba676
+  - df7bcd680b4f
   tool_panel_section_label: Metagenomic Analysis
 - name: t2t_report
   owner: devteam
@@ -802,6 +816,7 @@ tools:
   owner: iuc
   revisions:
   - 3905ccd5c631
+  - 482fb7008500
   - 6756c87dc2d4
   - 9108bd9450cb
   - edaa8572219d
@@ -1106,6 +1121,7 @@ tools:
   - 59be68ba26c2
   - 5bd3f053c303
   - 5fc94b3a4704
+  - 87ab790abdf6
   - aa1ac2f7a688
   - b66de1e9abfb
   - c6ba8470ed01
@@ -1157,6 +1173,7 @@ tools:
   - 4df95e2d7f61
   - 53255f6eecfc
   - 5ec75f5dae3c
+  - 6e8618432bea
   - 79de45b5069b
   - 7ed2edc1337f
   - 980d2a2e1180
@@ -1167,7 +1184,6 @@ tools:
   - c7c55b694974
   - d5659efd66aa
   - d681e989ac95
-  - d8d32326fbfb
   - de21b616f03a
   - e132e7d02a3e
   tool_panel_section_label: Mapping
@@ -1184,6 +1200,7 @@ tools:
   - d4b55e2beb12
   - eaa10652acc2
   - f4af63aaf57a
+  - f6ff91cb3120
   tool_panel_section_label: Mapping
 - name: bowtie_wrappers
   owner: devteam
@@ -1249,6 +1266,7 @@ tools:
   - cd9874cb9019
   - d027d1f4984e
   - d983d19fbbab
+  - eaeb33f475e9
   tool_panel_section_label: RNA Analysis
 - name: salmon
   owner: bgruening
@@ -1258,6 +1276,7 @@ tools:
 - name: featurecounts
   owner: iuc
   revisions:
+  - 11a7f9b9cfe1
   - 1759d845181e
   - 1b851f87fbe0
   - 30f6985f0ac7
@@ -1272,6 +1291,7 @@ tools:
   - a56fbe2d6ba7
   - af814359d244
   - c7bd0cc53524
+  - ce3c9c1ac7ca
   - de2c5e5a206c
   - ea04b737afa0
   - f9d49f5cb597
@@ -1344,10 +1364,12 @@ tools:
   - 92198ab2345f
   - a356a3e21032
   - ae618321f34a
+  - c44f3c61f41c
   - cbf488da3b2c
   - cef79931dda5
   - dd4df992d93d
   - eba36e001f45
+  - ff365aa70906
   tool_panel_section_label: RNA Analysis
 - name: dexseq
   owner: iuc
@@ -1357,7 +1379,7 @@ tools:
   - 2872c633f07e
   - 4ca0e679f21e
   - 62adf13b86ea
-  - 74ec758e63a4
+  - 98fd01004439
   - 9a7c5b6d8f1e
   - b47c006d90c5
   - df929f257179
@@ -1509,8 +1531,8 @@ tools:
   - 424aefbd7777
   - 56e104999978
   - 640d3af5d833
-  - 86e2413cf3f8
   - bfe57d6e0c4c
+  - d8362a868940
   tool_panel_section_label: Peak Calling
 - name: piranha
   owner: rnateam
@@ -1616,6 +1638,7 @@ tools:
   - 602de62d995b
   - 67c29afac85f
   - 8b3e3657034e
+  - 8f51a7500540
   - 9d1256d9ef0b
   - ae39895af5fe
   - bbcf5f7f2af2
@@ -1646,6 +1669,7 @@ tools:
 - name: snpsift_genesets
   owner: iuc
   revisions:
+  - 333c2f24e479
   - 60d04e5f3dcf
   - 9e6fa49c1077
   - d12a810c837e
@@ -1676,6 +1700,7 @@ tools:
   revisions:
   - 1d8ad7599f02
   - 42b38f6d9f68
+  - 92390a2cbb12
   tool_panel_section_label: Annotation
 - name: blast2go
   owner: peterjc
@@ -1703,6 +1728,7 @@ tools:
   revisions:
   - 4e21e4f2bc48
   - 563d1bdb7b80
+  - 90cf787c022c
   - cff5bd9c728d
   - dc480609d9c1
   tool_panel_section_label: Variant Calling
@@ -1712,6 +1738,7 @@ tools:
   - 09d6806c609e
   - 0abc5513f795
   - 2b3e65a4252f
+  - 2d6319686ea3
   - 5fab4f81391d
   - 9e8280e19338
   - bf8c1526871b
@@ -2117,6 +2144,7 @@ tools:
   - 1001172b5089
   - 21687e35f066
   - 22637b1a55bf
+  - 5e9fb41c56a4
   - 89be90465e11
   - a531317a3527
   - b03984136ce4
@@ -2372,6 +2400,7 @@ tools:
 - name: gemini_db_info
   owner: iuc
   revisions:
+  - 35da06b44b36
   - 7d75673f4d6f
   - b1e50c7b840e
   - b597e1cd14b1
@@ -2384,12 +2413,14 @@ tools:
   - 2e1155375cec
   - 9aad9ef0502c
   - 9b462be5a604
+  - ed961fbc943a
   tool_panel_section_label: Gemini
 - name: gemini_burden
   owner: iuc
   revisions:
   - 2adedc87b4b8
   - 95a149a9a75d
+  - ad751c5f07ee
   - c70d79e0eed7
   - df57188562f0
   tool_panel_section_label: Gemini
@@ -2401,12 +2432,14 @@ tools:
   - 77284ac1dcee
   - a26f0a30df65
   - d46017ddbf94
+  - dd898eba615a
   tool_panel_section_label: Gemini
 - name: gemini_stats
   owner: iuc
   revisions:
   - 56d27b51656b
   - 5c9efee9cb1e
+  - 7a3ea5b60cdf
   - a0ee6874a23b
   - cdd90678004a
   - ee894347fcd6
@@ -2421,6 +2454,7 @@ tools:
 - name: gemini_amend
   owner: iuc
   revisions:
+  - 12975d8333fb
   - 2281967e7bc3
   - a02cd62adb70
   - be828b79bd4d
@@ -2432,6 +2466,7 @@ tools:
   - 2bce41988d8e
   - 69b5327a1f88
   - 6b09debcfc49
+  - 7762ce1bca87
   - 9199331c3421
   - f81c35b76194
   tool_panel_section_label: Gemini
@@ -2453,6 +2488,7 @@ tools:
   owner: iuc
   revisions:
   - 142d95ab942e
+  - 3f9467fdd1b5
   - 712aa8283200
   - 9f0f5e984ae3
   - c2bd9670af64
@@ -2460,6 +2496,7 @@ tools:
 - name: gemini_lof_sieve
   owner: iuc
   revisions:
+  - 022a2d6f22f5
   - 2969a1f43b7d
   - 84ede9f5fddb
   - 90021fffff70
@@ -2469,6 +2506,7 @@ tools:
 - name: gemini_query
   owner: iuc
   revisions:
+  - 0f15dd4ed754
   - 11fdbee540e5
   - 5596c2dc4218
   - 666f60a9331a
@@ -2479,6 +2517,7 @@ tools:
 - name: gemini_fusions
   owner: iuc
   revisions:
+  - 1ad8a89c934c
   - 37f9901b674d
   - 8151a5a0e4f6
   - 91d53f89ca54
@@ -2495,6 +2534,7 @@ tools:
   - b5b53c27baca
   - cca3391dc8b4
   - cf61daf064fe
+  - fa3f688c2e33
   tool_panel_section_label: Gemini
 - name: gemini_de_novo
   owner: iuc
@@ -2509,6 +2549,7 @@ tools:
   - 0c8f7322f8fc
   - 3859552a63d8
   - 5bcaca8085bd
+  - 8ed06371fe08
   - f2f3bc622a16
   tool_panel_section_label: Gemini
 - name: gemini_recessive_and_dominant
@@ -2522,6 +2563,7 @@ tools:
   owner: iuc
   revisions:
   - 345d41f3f574
+  - 89d30b65356f
   - 93967598e18e
   - ce54eb6fd5f9
   - d509e44a3fe0
@@ -2533,6 +2575,7 @@ tools:
   - 5fd4a5f9ee31
   - 7b031989ea12
   - 96222aa3e86e
+  - 98c8a4b63976
   - e4e2128460e3
   - ef9991a4a9a7
   tool_panel_section_label: Gemini
@@ -2544,6 +2587,7 @@ tools:
   - 86e46972e183
   - 9e83673fa6d2
   - ae60026eac0c
+  - e107b378f75d
   tool_panel_section_label: Gemini
 - name: gemini_comp_hets
   owner: iuc
@@ -2559,6 +2603,7 @@ tools:
   - 2ddee6cd4a5a
   - 48021eee7e33
   - a6d326ffbb72
+  - fc09b92de85f
   tool_panel_section_label: Gemini
 - name: genome_diversity
   owner: miller-lab
@@ -2575,14 +2620,14 @@ tools:
 - name: stacks_genotypes
   owner: iuc
   revisions:
-  - 62a4b8e5e139
+  - ccadf9b291cd
   - dbe3901aace2
   tool_panel_section_label: RAD-seq
 - name: stacks_denovomap
   owner: iuc
   revisions:
+  - 48b49c5b3427
   - b8827c571fbd
-  - fdbcc560c691
   tool_panel_section_label: RAD-seq
 - name: stacks_ustacks
   owner: iuc
@@ -2593,33 +2638,33 @@ tools:
 - name: stacks_assembleperead
   owner: iuc
   revisions:
-  - 38ecfb8d52c6
   - bc108981ca68
+  - fdbed68f179f
   - fea78fd36a05
   tool_panel_section_label: RAD-seq
 - name: stacks_procrad
   owner: iuc
   revisions:
+  - 343073e3b095
   - 5d12647ff71f
-  - eded025438db
   tool_panel_section_label: RAD-seq
 - name: stacks_refmap
   owner: iuc
   revisions:
+  - 8b6f471264f0
   - ba76bd1eef47
-  - d7a482f44e08
   tool_panel_section_label: RAD-seq
 - name: stacks_cstacks
   owner: iuc
   revisions:
-  - 40cde06ae34a
+  - 1bd61efeff47
   - 5bd1418f4227
   tool_panel_section_label: RAD-seq
 - name: stacks_rxstacks
   owner: iuc
   revisions:
+  - 33e11cb7d404
   - 77f5db795774
-  - 8479d9a67998
   tool_panel_section_label: RAD-seq
 - name: stacks_pstacks
   owner: iuc
@@ -2633,7 +2678,7 @@ tools:
   - 45db1ba16163
   - 47e83073b7a1
   - 95286af4139b
-  - d1fad35bdb4a
+  - ac2d98d6ff8e
   - d504d945a655
   tool_panel_section_label: RAD-seq
 - name: gecco
