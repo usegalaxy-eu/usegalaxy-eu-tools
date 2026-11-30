@@ -85,6 +85,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: cctyper
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: clinker
     owner: iuc
     tool_panel_section_label: Annotation
@@ -230,6 +234,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: fair_bioheaders_metadata
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: fair_bioheaders_verify
     owner: iuc
     tool_panel_section_label: Annotation
@@ -247,6 +255,10 @@ tools:
     tool_panel_section_label: Annotation
 
   - name: fargene
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: fastan
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -271,6 +283,14 @@ tools:
     tool_panel_section_label: Annotation
 
   - name: flavotyper
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: foldmason_msa2lddt
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: foldmason_easy_msa
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -386,6 +406,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: lc_classify
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: mge_cluster
     owner: iuc
     tool_panel_section_label: Annotation
@@ -435,6 +459,10 @@ tools:
     tool_panel_section_label: Annotation
 
   - name: pling
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: pretext_to_asm
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -994,7 +1022,23 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: ucsc_axtsort
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: ucsc_bigwigaverageoverbed
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: ucsc_lavtopsl
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: ucsc_chainstitchid
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: ucsc_chainmergesort
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -3246,6 +3290,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
 
+  - name: myloasm
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
   - name: name2taxid
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
@@ -3258,7 +3306,51 @@ tools:
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
 
+  - name: qiime2_sidle_trim_dada2_posthoc
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: qiime2_sidle_reconstruct_taxonomy
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: qiime2_sidle_reconstruct_fragment_rep_seqs
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: qiime2_sidle_reconstruct_database
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: qiime2_sidle_reconstruct_counts
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: qiime2_sidle_prepare_extracted_region
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: qiime2_sidle_align_regional_kmers
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
   - name: samestr
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_sintax
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_export
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_classify
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_asv
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
 
@@ -7162,6 +7254,18 @@ tools:
     owner: devteam
     tool_panel_section_label: Statistics
 
+  - name: mic_50_90_verify_report
+    owner: iuc
+    tool_panel_section_label: Statistics
+
+  - name: mic_50_90_reporting
+    owner: iuc
+    tool_panel_section_label: Statistics
+
+  - name: mic_50_90_distribution
+    owner: iuc
+    tool_panel_section_label: Statistics
+
   - name: mine
     owner: devteam
     tool_panel_section_label: Statistics
@@ -7302,6 +7406,10 @@ tools:
     tool_panel_section_label: Text Manipulation
 
   - name: reshape2_melt
+    owner: iuc
+    tool_panel_section_label: Text Manipulation
+
+  - name: spacy_nlp
     owner: iuc
     tool_panel_section_label: Text Manipulation
 
@@ -8349,6 +8457,9 @@ tools:
   - name: data_manager_samestr
     owner: iuc
 
+  - name: data_manager_savont_dbs
+    owner: iuc
+
   - name: data_manager_selection_background
     owner: iuc
 
@@ -8359,6 +8470,9 @@ tools:
     owner: devteam
 
   - name: data_manager_semibin
+    owner: iuc
+
+  - name: data_manager_spacy_models
     owner: iuc
 
   - name: data_manager_stanza_models

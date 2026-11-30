@@ -50,6 +50,22 @@ tools:
     owner: bgruening
     tool_panel_section_label: "Convert Formats"
 
+  - name: spm_raw_header
+    owner: bgruening
+    tool_panel_section_label: Convert Formats
+
+  - name: pynxtools_spm_eln_files
+    owner: bgruening
+    tool_panel_section_label: Convert Formats
+
+  - name: pynxtools_spm_converter
+    owner: bgruening
+    tool_panel_section_label: Convert Formats
+
+  - name: tei_converter
+    owner: bgruening
+    tool_panel_section_label: Convert Formats
+
   - name: uniprot_rest_interface
     owner: bgruening
     tool_panel_section_label: Convert Formats
@@ -64,6 +80,18 @@ tools:
     tool_panel_section_label: Phylogenetics
 
 # RNA ANALYSIS
+  - name: ciriquant_prep_ciriquant
+    owner: bgruening
+    tool_panel_section_label: RNA Analysis
+
+  - name: ciriquant_ciriquant
+    owner: bgruening
+    tool_panel_section_label: RNA Analysis
+
+  - name: ciriquant_ciri_de
+    owner: bgruening
+    tool_panel_section_label: RNA Analysis
+
   - name: cleaverna
     owner: bgruening
     tool_panel_section_label: RNA Analysis
@@ -269,6 +297,10 @@ tools:
     tool_panel_section_label: Annotation
 
   - name: pfamscan
+    owner: bgruening
+    tool_panel_section_label: Annotation
+
+  - name: proteinortho
     owner: bgruening
     tool_panel_section_label: Annotation
 
@@ -499,6 +531,18 @@ tools:
   - name: 3dtrees_metadata
     owner: bgruening
     tool_panel_section_label: 'GIS Data Handling'
+
+  - name: 3dtrees_raster
+    owner: bgruening
+    tool_panel_section_label: 'GIS Data Handling'
+
+  - name: 3dtrees_trajectory
+    owner: bgruening
+    tool_panel_section_label: 'GIS Data Handling'
+
+  - name: 3dtrees_sidecar
+    owner: bgruening
+    tool_panel_section_label: 'GIS Data Handling'
     
     
 # GRAPH/DISPLAY DATA
@@ -587,7 +631,15 @@ tools:
 
 # MACHINE LEARNING
 
+  - name: cross_encoder_rerank
+    owner: bgruening
+    tool_panel_section_label: Machine Learning
+
   - name: dna_foundation_models
+    owner: bgruening
+    tool_panel_section_label: Machine Learning
+
+  - name: embed_faiss_search
     owner: bgruening
     tool_panel_section_label: Machine Learning
 
@@ -895,11 +947,19 @@ tools:
 
 
 
-  - name: 3dtrees_raster
+  - name: nexus_report_builder
     owner: bgruening
     tool_panel_section_label: Other Tools
 
-  - name: 3dtrees_sidecar
+  - name: nexus_llm_input
+    owner: bgruening
+    tool_panel_section_label: Other Tools
+
+  - name: nexus_eln_llm_merge
+    owner: bgruening
+    tool_panel_section_label: Other Tools
+
+  - name: nexus_eln_builder
     owner: bgruening
     tool_panel_section_label: Other Tools
 
@@ -909,6 +969,10 @@ tools:
 
   - name: stress_ng
     owner: bgruening-util
+    tool_panel_section_label: Other Tools
+
+  - name: zenodo_nomad_download
+    owner: bgruening
     tool_panel_section_label: Other Tools
 
 # PEAK CALLING

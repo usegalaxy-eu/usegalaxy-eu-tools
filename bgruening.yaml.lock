@@ -73,6 +73,7 @@ tools:
   revisions:
   - 0fd8efad2434
   - 288f703056b0
+  - 4db4d84e2f9a
   - 62f5a8b130db
   tool_panel_section_label: Convert Formats
 - name: hictk
@@ -93,6 +94,26 @@ tools:
   - 5ad32046903b
   - f6fa7e70120f
   tool_panel_section_label: Convert Formats
+- name: spm_raw_header
+  owner: bgruening
+  revisions:
+  - c73ffbe88dc8
+  tool_panel_section_label: Convert Formats
+- name: pynxtools_spm_eln_files
+  owner: bgruening
+  revisions:
+  - bd844c38106c
+  tool_panel_section_label: Convert Formats
+- name: pynxtools_spm_converter
+  owner: bgruening
+  revisions:
+  - 8524d2da6197
+  tool_panel_section_label: Convert Formats
+- name: tei_converter
+  owner: bgruening
+  revisions:
+  - 438878a60b0e
+  tool_panel_section_label: Convert Formats
 - name: uniprot_rest_interface
   owner: bgruening
   revisions:
@@ -111,6 +132,21 @@ tools:
   - 0b8ee9e94254
   - 681e50850546
   tool_panel_section_label: Phylogenetics
+- name: ciriquant_prep_ciriquant
+  owner: bgruening
+  revisions:
+  - 935be9a7d20a
+  tool_panel_section_label: RNA Analysis
+- name: ciriquant_ciriquant
+  owner: bgruening
+  revisions:
+  - d0ed6523a53a
+  tool_panel_section_label: RNA Analysis
+- name: ciriquant_ciri_de
+  owner: bgruening
+  revisions:
+  - 77334bddab67
+  tool_panel_section_label: RNA Analysis
 - name: cleaverna
   owner: bgruening
   revisions:
@@ -389,6 +425,11 @@ tools:
   revisions:
   - 15cff34c2005
   tool_panel_section_label: Annotation
+- name: proteinortho
+  owner: bgruening
+  revisions:
+  - 3aff453884a2
+  tool_panel_section_label: Annotation
 - name: psortb
   owner: bgruening
   revisions:
@@ -404,6 +445,7 @@ tools:
   owner: rnateam
   revisions:
   - 10b84b577117
+  - aadbe1067c20
   - f7746d145125
   tool_panel_section_label: Annotation
 - name: blobtoolkit
@@ -439,6 +481,7 @@ tools:
   - cb8dfd28c16f
   - cd256484eb1a
   - e27815e82dd4
+  - e3c10e66ef8f
   tool_panel_section_label: Assembly
 - name: instagraal
   owner: bgruening
@@ -502,6 +545,7 @@ tools:
   owner: bgruening
   revisions:
   - 3dd6be0cd8dd
+  - 743f687633f3
   - 8c99976de71e
   - a34826ae0a73
   - b61022e1b807
@@ -724,6 +768,7 @@ tools:
   - b05456e47259
   - b3279a32a87b
   - b5220726f15a
+  - d4b15d7e638c
   tool_panel_section_label: GIS Data Handling
 - name: 3dtrees_py3dtiles
   owner: bgruening
@@ -749,6 +794,7 @@ tools:
   - 237b54837e85
   - 6d1330bc4774
   - a5cc4a0173bf
+  - c0e925d8696c
   - d05a94b22333
   - e9480f1a724e
   - ec1128bd3a3c
@@ -922,10 +968,20 @@ tools:
   revisions:
   - fc43cdc81408
   tool_panel_section_label: Imaging
+- name: cross_encoder_rerank
+  owner: bgruening
+  revisions:
+  - 43a1aeb8dcd4
+  tool_panel_section_label: Machine Learning
 - name: dna_foundation_models
   owner: bgruening
   revisions:
   - 2e7bab5007f5
+  tool_panel_section_label: Machine Learning
+- name: embed_faiss_search
+  owner: bgruening
+  revisions:
+  - 5aa10a5ec0c4
   tool_panel_section_label: Machine Learning
 - name: keras_batch_models
   owner: bgruening
@@ -1459,6 +1515,7 @@ tools:
   owner: bgruening
   revisions:
   - 01b0fcc50e74
+  - 43e7a80b327e
   - c3088b191caa
   - e471a33a0894
   tool_panel_section_label: Machine Learning
@@ -1542,6 +1599,7 @@ tools:
   - 914a7b992c2c
   - 914dcb4df04c
   - 99898a312165
+  - b0773c28f1db
   - d7551996b4a3
   - f5c7e6442a10
   tool_panel_section_label: Machine Learning
@@ -1641,12 +1699,14 @@ tools:
 - name: sylph_query
   owner: bgruening
   revisions:
+  - 826ba8a06889
   - d2a4c2cb8779
   tool_panel_section_label: Metagenomic Analysis
 - name: sylph_profile
   owner: bgruening
   revisions:
   - 6c1ac7640090
+  - 6d7b96dcbdab
   tool_panel_section_label: Metagenomic Analysis
 - name: data_manager_sylph_database
   owner: bgruening
@@ -1743,6 +1803,34 @@ tools:
   - 515dc574a2bf
   - d5a67f827fb8
   tool_panel_section_label: Other Tools
+- name: 3dtrees_trajectory
+  owner: bgruening
+  revisions:
+  - 9ac1b43bfef3
+  tool_panel_section_label: Other Tools
+- name: nexus_report_builder
+  owner: bgruening
+  revisions:
+  - 17022c4bf2d4
+  tool_panel_section_label: Other Tools
+- name: nexus_llm_input
+  owner: bgruening
+  revisions:
+  - 3b65d032ffaa
+  - e88403e2c77b
+  tool_panel_section_label: Other Tools
+- name: nexus_eln_llm_merge
+  owner: bgruening
+  revisions:
+  - a993a6ccd738
+  - c0a996b3316d
+  tool_panel_section_label: Other Tools
+- name: nexus_eln_builder
+  owner: bgruening
+  revisions:
+  - 2d690023a5fb
+  - a81329003973
+  tool_panel_section_label: Other Tools
 - name: pynxtools_peak_finding
   owner: bgruening
   revisions:
@@ -1752,6 +1840,12 @@ tools:
   owner: bgruening-util
   revisions:
   - 254cd55c9900
+  tool_panel_section_label: Other Tools
+- name: zenodo_nomad_download
+  owner: bgruening
+  revisions:
+  - 17278aff9081
+  - ab0abc0bad3e
   tool_panel_section_label: Other Tools
 - name: dewseq
   owner: rnateam
@@ -1945,6 +2039,7 @@ tools:
   revisions:
   - 3b395a0a8c02
   - 53bd3f589de0
+  - cfe9a15f5705
   tool_panel_section_label: Text Manipulation
 - name: pharmcat
   owner: bgruening
