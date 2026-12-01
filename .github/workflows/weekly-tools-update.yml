@@ -157,7 +157,7 @@ jobs:
         run: uv pip install --system -r requirements.txt
 
       - name: Download all sync artifacts
-        uses: actions/download-artifact@v8.0.1
+        uses: actions/download-artifact@v8.0.2
         with:
           pattern: sync-changes-*
           merge-multiple: true
@@ -220,7 +220,7 @@ jobs:
         run: uv pip install --system -r requirements.txt
 
       - name: Download updated lockfiles
-        uses: actions/download-artifact@v8.0.1
+        uses: actions/download-artifact@v8.0.2
         with:
           name: updated-lockfiles
           merge-multiple: true
@@ -285,7 +285,7 @@ jobs:
         run: uv pip install --system -r requirements.txt
 
       - name: Download sync artifacts
-        uses: actions/download-artifact@v8.0.1
+        uses: actions/download-artifact@v8.0.2
         with:
           pattern: sync-changes-*
           merge-multiple: true
@@ -294,7 +294,7 @@ jobs:
         # Per-leg artifacts named deprecate-<lockfile>; merged, the lockfiles land at
         # the workspace root and the not-installable files in their subdirectory.
         if: ${{ needs.deprecate.result == 'success' || needs.deprecate.result == 'failure' }}
-        uses: actions/download-artifact@v8.0.1
+        uses: actions/download-artifact@v8.0.2
         with:
           pattern: deprecate-*
           merge-multiple: true
