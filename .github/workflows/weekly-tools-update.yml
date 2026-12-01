@@ -114,7 +114,7 @@ jobs:
 
       - name: Upload sync changes
         if: steps.check_changes.outputs.files_changed == 'true'
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: sync-changes-${{ matrix.name }}
           # scripts/.last-*-sync-sha are dotfiles, which upload-artifact skips by default
@@ -179,7 +179,7 @@ jobs:
         # deprecate legs re-upload their single lockfile as `deprecate-*` artifacts,
         # which is what assemble-pr consumes - so this bundle is never downloaded by
         # assemble-pr (downloading both would clobber at the workspace root).
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: updated-lockfiles
           path: '*.yaml.lock'
@@ -242,7 +242,7 @@ jobs:
           LOCKFILE: ${{ matrix.lockfile }}
 
       - name: Upload changes
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         if: always()
         with:
           name: deprecate-${{ matrix.lockfile }}
