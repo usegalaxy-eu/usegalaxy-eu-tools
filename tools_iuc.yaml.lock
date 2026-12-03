@@ -178,6 +178,7 @@ tools:
   revisions:
   - 26eaf4c23a8c
   - 9bdf73d60011
+  - f2932a38fddc
   tool_panel_section_label: Annotation
 - name: codon_freq_from_bicodons
   owner: iuc
@@ -428,6 +429,7 @@ tools:
   owner: iuc
   revisions:
   - 6e0804c9c737
+  - 835cbaba2489
   - f60a71dbbd88
   tool_panel_section_label: Annotation
 - name: fair_bioheaders_verify
@@ -438,6 +440,7 @@ tools:
   - 5299b074177e
   - 5933912ff575
   - 5ba3d99b7e4c
+  - f3ec95898ae2
   - fe0f8cf4c16c
   tool_panel_section_label: Annotation
 - name: fair_bioheaders_strip
@@ -445,6 +448,7 @@ tools:
   revisions:
   - 3d10a5852521
   - 6d92cf09798c
+  - b26c0f4d5302
   - c38cd6bead2e
   - cdbffae4e13a
   - df56b466d907
@@ -459,11 +463,13 @@ tools:
   - 64cee848db28
   - 70f7eb0ed423
   - 9f360f47a41b
+  - d737fbcd5f53
   tool_panel_section_label: Annotation
 - name: fair_bioheaders_combine
   owner: iuc
   revisions:
   - 4324c263d149
+  - 85223b6cb867
   - 96a98e637f09
   - ad8d567795eb
   - af68af0222c8
@@ -8907,6 +8913,7 @@ tools:
   - 70b492856e17
   - 7834132949bc
   - 9053a39d7994
+  - fae7f5912485
   tool_panel_section_label: Metagenomic Analysis
 - name: kmer2stats
   owner: iuc
@@ -11128,6 +11135,11 @@ tools:
   - 73ca13a7ec5f
   - d491589307e7
   tool_panel_section_label: Operate on Genomic Intervals
+- name: molsig
+  owner: iuc
+  revisions:
+  - a2729e3d8d32
+  tool_panel_section_label: Other Tools
 - name: packaged_annotation_loader
   owner: iuc
   revisions:
@@ -11542,6 +11554,7 @@ tools:
   - 6f04f22bba43
   - a21e02af4488
   - ae402c31b9f1
+  - c4269f63b172
   tool_panel_section_label: Phylogenetics
 - name: fastreer_fasta2dist
   owner: iuc
@@ -11550,11 +11563,13 @@ tools:
   - a9c255c50d83
   - c41888919080
   - cb7eb614c1cb
+  - d142fef3e79c
   tool_panel_section_label: Phylogenetics
 - name: fastreer_vcf2dist
   owner: iuc
   revisions:
   - 08a48e2d34ee
+  - 16df156e35a5
   - 9a5686edd8e1
   - a0fbb6b9a194
   - dc5fbb86dd4d
@@ -11565,6 +11580,7 @@ tools:
   - 030d802b3706
   - 20dfb6d71724
   - 5ea9b32aaef6
+  - 6f33d395e377
   - fdce1cf130cd
   tool_panel_section_label: Phylogenetics
 - name: foldtree
@@ -17013,6 +17029,7 @@ tools:
   - 3d9253661554
   - 4a1e678b9570
   - 54acd5139cab
+  - 59d38c697809
   - 630e1f44a843
   - 640c0b8cc8bf
   - 948903a8555d
@@ -17030,6 +17047,7 @@ tools:
   - 7e7e80991682
   - 95e88f407e86
   - a09398bc953a
+  - c9f44c4d91b4
   - cd5d77d118f2
   - dda5772507b2
   - e78fe0649ed4
@@ -17039,6 +17057,7 @@ tools:
   revisions:
   - 1980b199b14a
   - 2b618ed582da
+  - 35853abaadbe
   - 53b22b7dff19
   - 571e71f18b4f
   - 5a98e780fe72
@@ -17059,6 +17078,7 @@ tools:
   - 55c855236438
   - 5b9314d73110
   - 71d12e50c520
+  - 906ecc297977
   - a57b20e33cff
   - b805b7058e56
   - d17f930148a5
@@ -17397,6 +17417,10 @@ tools:
   owner: iuc
   revisions:
   - 911db5710d76
+- name: data_manager_molecule_signature
+  owner: iuc
+  revisions:
+  - 9eb2f674845d
 - name: data_manager_ncbi_taxonomy_sqlite
   owner: iuc
   revisions:
@@ -17504,6 +17528,7 @@ tools:
   owner: iuc
   revisions:
   - 1439dface5bf
+  - c78c1a3e0934
 - name: data_manager_pharokka
   owner: iuc
   revisions:
@@ -17522,6 +17547,7 @@ tools:
   revisions:
   - 10232d2b5062
   - 3a3cb74b3f6e
+  - 64be9bba44f4
   - 750d902de22c
   - b2a92f75fda8
   - e7b39a7e0024
