@@ -1228,6 +1228,12 @@ tools:
     owner: galaxyp
     tool_panel_section_label: Proteomics
 # DATA MANAGERS
+  - name: data_manager_easypqp_models
+    owner: galaxyp
+
+  - name: data_manager_alphapeptdeep_models
+    owner: galaxyp
+
   - name: data_manager_ms2pip_models
     owner: galaxyp
 
@@ -1237,6 +1243,18 @@ tools:
     tool_panel_section_label: Graph/Display Data
 
 # PROTEOMICS
+  - name: easypqp_library
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
+  - name: easypqp_insilico
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
+  - name: easypqp_convert
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
   - name: epicore
     owner: galaxyp
     tool_panel_section_label: Proteomics
@@ -1294,6 +1312,22 @@ tools:
     tool_panel_section_label: Proteomics
 
   - name: qpx_validate
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
+  - name: quantmsrescoring_transfer_learning
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
+  - name: quantmsrescoring_spectrum2feature
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
+  - name: quantmsrescoring_psm_feature_clean
+    owner: galaxyp
+    tool_panel_section_label: Proteomics
+
+  - name: quantmsrescoring_msrescore2feature
     owner: galaxyp
     tool_panel_section_label: Proteomics
 
