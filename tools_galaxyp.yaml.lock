@@ -2463,16 +2463,40 @@ tools:
   revisions:
   - a5ad66ae8f9f
   tool_panel_section_label: Proteomics
+- name: data_manager_easypqp_models
+  owner: galaxyp
+  revisions:
+  - 181d11831239
+- name: data_manager_alphapeptdeep_models
+  owner: galaxyp
+  revisions:
+  - c147a32f03f8
 - name: data_manager_ms2pip_models
   owner: galaxyp
   revisions:
   - 3f82f558cde6
   - 4540857b40e0
+  - ffaa31744458
 - name: pmultiqc
   owner: galaxyp
   revisions:
   - e984dbc15307
   tool_panel_section_label: Graph/Display Data
+- name: easypqp_library
+  owner: galaxyp
+  revisions:
+  - a1af775bf844
+  tool_panel_section_label: Proteomics
+- name: easypqp_insilico
+  owner: galaxyp
+  revisions:
+  - 7fd02effc853
+  tool_panel_section_label: Proteomics
+- name: easypqp_convert
+  owner: galaxyp
+  revisions:
+  - 18955ac6d56e
+  tool_panel_section_label: Proteomics
 - name: epicore
   owner: galaxyp
   revisions:
@@ -2547,6 +2571,26 @@ tools:
   owner: galaxyp
   revisions:
   - 12b6f3560594
+  tool_panel_section_label: Proteomics
+- name: quantmsrescoring_transfer_learning
+  owner: galaxyp
+  revisions:
+  - 8a757d5a2d77
+  tool_panel_section_label: Proteomics
+- name: quantmsrescoring_spectrum2feature
+  owner: galaxyp
+  revisions:
+  - 74805de9c3cb
+  tool_panel_section_label: Proteomics
+- name: quantmsrescoring_psm_feature_clean
+  owner: galaxyp
+  revisions:
+  - 8bb8dbb955bc
+  tool_panel_section_label: Proteomics
+- name: quantmsrescoring_msrescore2feature
+  owner: galaxyp
+  revisions:
+  - 230a7e3b2b0c
   tool_panel_section_label: Proteomics
 - name: quantmsutils_checksamplesheet
   owner: galaxyp
