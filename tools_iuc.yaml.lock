@@ -824,7 +824,7 @@ tools:
 - name: pretext_to_asm
   owner: iuc
   revisions:
-  - 3c85d9062b08
+  - 8ac2a77cef5b
   - ff40cdf4a6cc
   tool_panel_section_label: Annotation
 - name: primer3
@@ -1334,6 +1334,7 @@ tools:
   revisions:
   - 35dc2f57d755
   - 38d10a69748a
+  - 6678ce2c961f
   - adab852c8216
   - dcd291aeb8a9
   tool_panel_section_label: Annotation
@@ -1341,23 +1342,27 @@ tools:
   owner: iuc
   revisions:
   - 453ebddf5bb2
+  - a16bd79da5e1
   tool_panel_section_label: Annotation
 - name: homer_findmotifsgenome
   owner: iuc
   revisions:
   - 081139509124
   - 3126da33847c
+  - 72e46ed89885
   - a8f207b43f64
   - ec974e69e0b5
   tool_panel_section_label: Annotation
 - name: homer_gtf_to_annotations
   owner: iuc
   revisions:
+  - d1c6119264e2
   - df55927535ed
   tool_panel_section_label: Annotation
 - name: homer_scanmotifgenomewide
   owner: iuc
   revisions:
+  - ca12fb9aff94
   - db456c398880
   - f15794662a69
   tool_panel_section_label: Annotation
@@ -1686,6 +1691,7 @@ tools:
 - name: spotyping
   owner: iuc
   revisions:
+  - 8e24b5528005
   - efa2be6db310
   tool_panel_section_label: Annotation
 - name: staramr
@@ -2343,9 +2349,9 @@ tools:
 - name: pretext_graph
   owner: iuc
   revisions:
+  - 61ac10a8d54b
   - 936a1edffce8
   - 9491362ac1cd
-  - c77b2e6491a2
   - e33805ae8168
   - eca7d3a0c5f2
   tool_panel_section_label: Assembly
@@ -2357,6 +2363,7 @@ tools:
   - 0d0e8d0691c8
   - 0fca204628d2
   - 2b16ba799da9
+  - 3564aad9edde
   - 67c0b6ecddc8
   - 7c2e9bc2123b
   - 8fef980d48b5
@@ -4980,6 +4987,7 @@ tools:
   - 21e491ad532a
   - 4e0e492c941c
   - 58124285e462
+  - 855c9a83bfb4
   - 86ec2f06de3c
   - 94fe43e75ddc
   - b2860df42e16
@@ -5205,6 +5213,7 @@ tools:
   - cfc412b91a57
   - da25e82a51a8
   - ff02cf8f66f0
+  - ff04a9ac5b46
   tool_panel_section_label: Graph/Display Data
 - name: pygenometracks
   owner: iuc
@@ -8901,6 +8910,7 @@ tools:
   owner: iuc
   revisions:
   - 56236acaad45
+  - 8ab9fd43e4c6
   tool_panel_section_label: Metagenomic Analysis
 - name: vapor
   owner: iuc
@@ -11089,6 +11099,7 @@ tools:
 - name: ngmlr
   owner: iuc
   revisions:
+  - 987d831a6c4f
   - bb51c75a0157
   tool_panel_section_label: Nanopore
 - name: ont_fast5_api_compress_fast5
@@ -11314,16 +11325,19 @@ tools:
 - name: ncbi_entrez_direct_esearch
   owner: iuc
   revisions:
+  - 31b8885b5bdb
   - 95b5c34650b6
   tool_panel_section_label: Other Tools
 - name: ncbi_entrez_direct_einfo
   owner: iuc
   revisions:
   - 293191f3afcd
+  - 8cde1c15b102
   tool_panel_section_label: Other Tools
 - name: ncbi_entrez_direct_efetch
   owner: iuc
   revisions:
+  - 7854088cff05
   - af03467ca379
   tool_panel_section_label: Other Tools
 - name: lcrgenie
@@ -13294,6 +13308,7 @@ tools:
 - name: mirnature
   owner: iuc
   revisions:
+  - cc481ca42b83
   - dd2f87ccbd2c
   tool_panel_section_label: RNA Analysis
 - name: proseg
@@ -14285,6 +14300,7 @@ tools:
   - 91d89a597aac
   - ab04d9a08de8
   - b1a8d09e5a82
+  - c1ddb1298f37
   - efd53f6ceb16
   tool_panel_section_label: SAM/BAM
 - name: tasmanian_mismatch
@@ -15622,6 +15638,7 @@ tools:
   - 2c372041ed8c
   - 4f7a47e3857c
   - 56b2ff2b3eb0
+  - 747a2a4788de
   - 8a2e296c07ef
   - 8a885a1a92ea
   - af15465b9923
@@ -15640,6 +15657,7 @@ tools:
   - 22637b1a55bf
   - 5e9fb41c56a4
   - 6ee0065a5eef
+  - 899bd339a365
   - 89be90465e11
   - a531317a3527
   - b03984136ce4
@@ -15660,6 +15678,7 @@ tools:
   - 75a85c76c9c6
   - 8408bffd5616
   - 8627b2b383b4
+  - 99d5ae58b50b
   - bf1f4994f104
   - ccb83bf54de0
   - f1cf96bb95c6
@@ -15677,6 +15696,7 @@ tools:
   - 81426b3cf18b
   - c3c930926708
   - d144af39073a
+  - fe45c716f830
   tool_panel_section_label: Variant Calling
 - name: bcftools_consensus
   owner: iuc
@@ -15684,6 +15704,7 @@ tools:
   - 1829900b5dcd
   - 1df5daae11ed
   - 2363ef414c9b
+  - 2cc04d072f9a
   - 5490a1c40d58
   - 8aa352093d73
   - 95c6f3f4c77f
@@ -15706,6 +15727,7 @@ tools:
   - 407be6744cd4
   - 506cb7ed2a11
   - 685f181d5378
+  - 84c4553b9e7d
   - 9b29129fb491
   - a20d6492132d
   - e968db9208a4
@@ -15720,6 +15742,7 @@ tools:
   - 68736d355615
   - 6b6eaa54a4ff
   - 7887b9d94c05
+  - 8455c03cce2b
   - cfd81f17580b
   - de68c11034f6
   - ecc9192912b8
@@ -15730,6 +15753,7 @@ tools:
   - 039ea3f1dea9
   - 13fe5ac0fe2e
   - 1da985043619
+  - 417c6219863f
   - 52e80e381c79
   - 633588f5cf1b
   - 64a8f7dae3ad
@@ -15749,6 +15773,7 @@ tools:
   - 33bd9301568c
   - 3502f0e1f0e4
   - 46fcafba49ec
+  - 81a72593ca26
   - a892912c09d5
   - bc199fd136f8
   - e6074f40d2b3
@@ -15766,6 +15791,7 @@ tools:
   - 9243f0e24906
   - a29a2f40b665
   - b303ce48d7d3
+  - bde1bb470feb
   - d1ffe13f696e
   tool_panel_section_label: Variant Calling
 - name: bcftools_isec
@@ -15776,6 +15802,7 @@ tools:
   - 3d21f507fc5d
   - 57f36434474f
   - 5f27e814a119
+  - 600cd370f073
   - 60e73d60fe1a
   - 6de9e8a3619b
   - 81e4014fa809
@@ -15786,6 +15813,7 @@ tools:
 - name: bcftools_merge
   owner: iuc
   revisions:
+  - 0e4612d64817
   - 2215287d5cc9
   - 27026ed52654
   - 52f6b7ac3739
@@ -15808,6 +15836,7 @@ tools:
   - 56556e1267de
   - 5660b21a0dbd
   - 61b171ed53b5
+  - 6744dc94cf1f
   - a0c219ecb5e7
   - cd06642e9c20
   - ce9396ddcb2b
@@ -15826,6 +15855,7 @@ tools:
   - 56f9ad455424
   - 67e2bd1c4579
   - 6deb4d549bc9
+  - 94655b9dad5a
   - a404f786a94c
   - aaac3ed89508
   - da6fc9f4a367
@@ -15843,11 +15873,13 @@ tools:
   - 7ef488b08a23
   - 845a7025ba81
   - 87aa2e0a126e
+  - cb059668d5a3
   - f88f74d5b1e9
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_fixploidy
   owner: iuc
   revisions:
+  - 0da7c4f3908b
   - 63f55d6d027d
   - c72d6d81f3c2
   - f203ea355bc8
@@ -15857,6 +15889,7 @@ tools:
   owner: iuc
   revisions:
   - 126441030fe2
+  - 207af464af51
   - 26657b72001e
   - 726af0d7c6ec
   - fea209b23f19
@@ -15866,6 +15899,7 @@ tools:
   revisions:
   - 3eb41c42dad2
   - 69ad30be1a8b
+  - ad7b95044187
   - daacf86ef5c5
   - ecb9cfd7b005
   tool_panel_section_label: Variant Calling
@@ -15875,6 +15909,7 @@ tools:
   - 64e76575fb9a
   - 77ef94662f08
   - ade0d3c3ec1c
+  - cdd71e249d2f
   - f2f5d45e3bca
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_frameshifts
@@ -15886,6 +15921,7 @@ tools:
   - 3c6952a2b0e4
   - 4517996e7c99
   - 77877eec9e8b
+  - 7fd90262650a
   - 96d2000977ab
   - abd806291372
   - b03c0b3e67a6
@@ -15897,6 +15933,7 @@ tools:
   revisions:
   - 433f1673736a
   - 793ae03deb13
+  - 8329ce3bd639
   - be4ec896d051
   - fe8a50b18a1a
   tool_panel_section_label: Variant Calling
@@ -15906,6 +15943,7 @@ tools:
   - 0191cb8fb3da
   - 42345cc2c76e
   - 62a46e731ea1
+  - 66cd5fb09d5b
   - b6a0766aec3b
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_setgt
@@ -15914,6 +15952,7 @@ tools:
   - 11af7fce71cf
   - 2c4941386820
   - 394dbf428c7b
+  - 3a94ee25cb6c
   - 40daf124be88
   - 76609128aef7
   - a730269af659
@@ -15924,6 +15963,7 @@ tools:
 - name: bcftools_plugin_split_vep
   owner: iuc
   revisions:
+  - 18b76342c57f
   - 19bc0b6f6bc8
   - 3b6cd8086498
   - 527c286bda7e
@@ -15937,6 +15977,7 @@ tools:
 - name: bcftools_query
   owner: iuc
   revisions:
+  - 19a80871406f
   - 1dc6f1ac7f32
   - 31a1b89eab9b
   - 3ce32adc55b2
@@ -15953,6 +15994,7 @@ tools:
   revisions:
   - 2261ddc23215
   - 318fe1d30b8f
+  - 37be67b57024
   - 42ea0834eacb
   - fb631fd605e8
   tool_panel_section_label: Variant Calling
@@ -15961,6 +16003,7 @@ tools:
   revisions:
   - 2331ddcbd5aa
   - 4db0695a6fc7
+  - 5648e20da6aa
   - 79489d5685dd
   - a0b1c0bdfa5a
   - aa3b39d2a7f6
@@ -15981,6 +16024,7 @@ tools:
   - 6b8dc8b2e22f
   - 78cd8b69da4c
   - acfd6984d130
+  - d9c6429c4e54
   - f44f646aa172
   - fa65af07ce7d
   tool_panel_section_label: Variant Calling
@@ -15991,6 +16035,7 @@ tools:
   - 4d3ce9dc1525
   - 591cc8518033
   - 7aea930ab6cc
+  - 7c06486b49c3
   - 89a5368babd2
   - 999c1918479b
   - b17394940c7a
@@ -16011,11 +16056,13 @@ tools:
   - 3ca3de4e5291
   - 45076ee0438a
   - 59fa8742285e
+  - 67a3f5d12855
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_mendelian
   owner: iuc
   revisions:
   - a54d72e559a8
+  - a6b73c111a12
   - e52c0cfa25c4
   - eed37e76acd1
   - f85eb1b3d863
@@ -16025,12 +16072,14 @@ tools:
   revisions:
   - 0c50683a9c94
   - 46727367e2f5
+  - 5144afe6f09d
   - 66520720289f
   - 7e177dfd2ad0
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_tag2tag
   owner: iuc
   revisions:
+  - 274a301456b3
   - 4e4f9c001b11
   - 9268b0ad92af
   - 95e370911d4c
@@ -16437,11 +16486,13 @@ tools:
   - 53d90d86fc83
   - 6f383714149d
   - 9946bd542898
+  - 99d9e4669fb0
   - c34eab9d5134
   tool_panel_section_label: Variant Calling
 - name: delly_classify
   owner: iuc
   revisions:
+  - 1d03d37b47b1
   - d31211a43b19
   - d3bc6ec7881f
   - df4300f300e4
@@ -16450,12 +16501,14 @@ tools:
   owner: iuc
   revisions:
   - 56781a718729
+  - 723972c193a0
   - 8ad49c4272ea
   - d402af96808e
   tool_panel_section_label: Variant Calling
 - name: delly_filter
   owner: iuc
   revisions:
+  - 4b72dcb60779
   - 6184cfc70e28
   - 74f9f312c713
   - 9919057a466c
@@ -16467,6 +16520,7 @@ tools:
   revisions:
   - 629a0066003d
   - 97f649646cc1
+  - a3bb3437335a
   - ceda4714f3a1
   - d30785dbe6b7
   - d5124d5c8131
@@ -16479,6 +16533,7 @@ tools:
   - 6331d804f983
   - 6c44bbc0eaa5
   - 97c7441aed0d
+  - c10ae05b5109
   tool_panel_section_label: Variant Calling
 - name: ensembl_vep
   owner: iuc
@@ -16720,6 +16775,7 @@ tools:
   - 272aca44b3dd
   - 2c0ac05fe240
   - 66b35562554d
+  - 995decb0f385
   - 9c48485bf664
   - f76d842e960f
   tool_panel_section_label: Variant Calling
