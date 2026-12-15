@@ -159,6 +159,7 @@ tools:
   - 46ae58b1d792
   - 4e70d88adf2f
   - 602fb8e63aa7
+  - 6a35c8abd895
   - 94170eee0ad8
   - bb935709506a
   - c5a90fa4b8dd
@@ -244,6 +245,7 @@ tools:
   - 4e3bbaa0b70f
   - 803cef749306
   - a9e277918026
+  - eef9ff971751
 - name: data_manager_bwa_mem2_index_builder
   owner: iuc
   revisions:
@@ -367,6 +369,11 @@ tools:
   revisions:
   - adc9ab7a10ab
   - b8754cd964c0
+- name: dedup_rs
+  owner: iuc
+  revisions:
+  - c6a2dd3ee4da
+  tool_panel_section_label: Annotation
 - name: dnaapler
   owner: iuc
   revisions:
@@ -830,6 +837,7 @@ tools:
 - name: primer3
   owner: iuc
   revisions:
+  - 4e8989fad179
   - 7fc1a2b7ddcb
   tool_panel_section_label: Annotation
 - name: psauron
@@ -2344,6 +2352,7 @@ tools:
   revisions:
   - 11e5408fd238
   - 868053394d61
+  - fbe0be7dcfab
   - fe0dc27e6327
   tool_panel_section_label: Assembly
 - name: pretext_graph
@@ -4847,6 +4856,7 @@ tools:
 - name: ncbi_acc_download
   owner: iuc
   revisions:
+  - 1c12b81733b8
   - 1c58de56d587
   - 28587613264f
   - e063168e0a81
@@ -5333,6 +5343,7 @@ tools:
   - 952abbc4b1de
   - 989cec209ba2
   - b53973719d7b
+  - d2c291f49c95
   - e0bf4c323e9d
   - ee745fbe9f14
   - fb7068d30ec9
@@ -5344,6 +5355,7 @@ tools:
   - 047e75f47337
   - 1e52af48d34e
   - 57aeaf6b237d
+  - 6d58f8c6c369
   - 7157e98ec11a
   - 7ec5229e2a19
   - 8c5cecbfc3aa
@@ -5360,6 +5372,7 @@ tools:
   - 0671a38a29d5
   - 163fd744e235
   - 23b8d6b8960c
+  - 6746a87cc572
   - 8287cffbc375
   - cab616fe7e64
   tool_panel_section_label: HiCExplorer
@@ -5373,6 +5386,7 @@ tools:
   - 43c24d0bd463
   - 46793007f090
   - 61e2d34c5b99
+  - 63e80455c7e0
   - 84ebde3dbe86
   - ae8bf5420df2
   - b9ab56aecd18
@@ -5384,6 +5398,7 @@ tools:
   revisions:
   - 000ddd5f0f82
   - 44d6bef89faa
+  - 44ec0764f582
   - 7095bb186016
   - 853c072bbb11
   - 9ea228a9afc8
@@ -5406,6 +5421,7 @@ tools:
   - 6bc82c6d6620
   - 6ef732512682
   - 7668fac6cc3a
+  - acf620543cbc
   - d637779642e3
   - e9cf8387e386
   - f8320df1866b
@@ -5423,6 +5439,7 @@ tools:
   - 90d52ca89318
   - c4ed35f4f77f
   - dbfd2cfc0f66
+  - e7316e0c02bd
   - f881c94fb3b3
   - fdcf45efac66
   tool_panel_section_label: HiCExplorer
@@ -5432,6 +5449,7 @@ tools:
   - 462f7a0c85f6
   - 628259b7ffb4
   - 83570b36593e
+  - 91a3c7a7dfab
   - 91abc3b2e948
   - 9d02f1819e81
   - b285586b61a6
@@ -5445,6 +5463,7 @@ tools:
   owner: bgruening
   revisions:
   - 1151da933afd
+  - 12b5377f5e60
   - 2dccb6bb0add
   - 733162fae8b0
   - 74b3932d0836
@@ -5460,6 +5479,7 @@ tools:
   owner: bgruening
   revisions:
   - 0c812ed34277
+  - 3750aae51428
   - 63c8377c58b3
   - 7066a1eda176
   - 8286e361f89c
@@ -5480,6 +5500,7 @@ tools:
   - 0ec8d77d1833
   - 1a21b8444747
   - 2818b428a5c5
+  - 2da02c5d2872
   - 4b6a36c18e5e
   - 8a11d70b6cd8
   - b15d27c440fd
@@ -5501,6 +5522,7 @@ tools:
   - 9767c021cd58
   - 9edf8894a22d
   - a4c13ddcc8ee
+  - b35cdcc3fc7e
   - d9967770de96
   - dae4cf95691d
   - ed2cca6b5de4
@@ -5510,12 +5532,14 @@ tools:
   revisions:
   - 0c22e9361298
   - 7bbea5b6154e
+  - 9f69cb065fc6
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hiccomparematrices
   owner: bgruening
   revisions:
   - 2f74c344d0a0
   - 3ee5332bf57c
+  - 4289f4a958be
   - 4f9305d3bb34
   - 55b4b8bc250d
   - 6d2c4187805b
@@ -5536,6 +5560,7 @@ tools:
   - 4401ed529d2c
   - 4630448a0d88
   - 536a6f0d260c
+  - 8ade712685f0
   - 8d764e8acdf5
   - a315574104c6
   - bd6e26c47853
@@ -5553,6 +5578,7 @@ tools:
   - 3b15581e7ca7
   - 3e598b8e72e7
   - 5bc3e1ae21be
+  - 63a4a20649b5
   - 835d4d727688
   - a83732c79949
   - c0737631eea1
@@ -5571,6 +5597,7 @@ tools:
   - c5ce0cbf73dc
   - ccb35fd640b9
   - d5bf8c60d661
+  - db1914a136c4
   - e4cb7809df61
   - ea19190ce5e0
   - f5a37c3906cc
@@ -5587,6 +5614,7 @@ tools:
   - 5faa9d3839d0
   - 5fe7376d9ff0
   - 61ddd95c5671
+  - 82a714c6296b
   - bab2fa7355d9
   - cd40ca76865a
   - e89d515c3594
@@ -5600,6 +5628,7 @@ tools:
   - 18bf75bf5d67
   - 2d1f9759fa0e
   - 5759cd7db0d1
+  - 5a4e08ee6448
   - 6a3f6054eb24
   - bf9379529c3e
   - c3f9037423bd
@@ -5611,6 +5640,7 @@ tools:
   owner: bgruening
   revisions:
   - 07dd436ea686
+  - 09bb9a1f2647
   - 304782b9a927
   - 5b245b3ded3f
   - 5dfba24d7bdd
@@ -5626,6 +5656,7 @@ tools:
   - 3f552d62a93a
   - 430acc59e883
   - 6c5097f6d41e
+  - 793acc27d82e
   - 8339f6708553
   - 9369e9b11b8d
   - 972dcccb5bbc
@@ -5640,6 +5671,7 @@ tools:
   - 1d9b575fe97d
   - 1f40790a27c8
   - 5746d61f0a91
+  - 5f8c4f3a50c6
   - 6b7987d22eab
   - 6bda631b9239
   - 755df866ad0c
@@ -5655,6 +5687,7 @@ tools:
   revisions:
   - 1fa29fabe773
   - 409396ea5cf0
+  - 5fc1689e5e77
   - 7f7c6ead2d0d
   - 89fb1aab755b
   - 9a02ac4d4f6e
@@ -5672,6 +5705,7 @@ tools:
   - 708e1b8eff5c
   - 782e3ae92bc6
   - b0f33533181d
+  - c7a7b5de1ba8
   - ca97d2b2b59e
   - de14870013da
   - e4f8fceab96a
@@ -5683,11 +5717,13 @@ tools:
   - 3f55296daae6
   - 55b013e59018
   - c261b6b05ee3
+  - c8d09e695b00
   - eddb1f249f6c
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicmergedomains
   owner: bgruening
   revisions:
+  - 2e241fb60b96
   - 4b194e675916
   - 6b9b4fd51308
   - 6f725a516914
@@ -5704,6 +5740,7 @@ tools:
   - 420868438a99
   - 49b82255b72f
   - 59d3fa4c16f5
+  - 78a006bb9904
   - 7f88b2b4662d
   - 8169710bd2fb
   - 910c6a1c3a27
@@ -5716,6 +5753,7 @@ tools:
   revisions:
   - 03dd3c16ae4e
   - 11fa44ee0603
+  - 1738fa386e24
   - 25c8de0997f8
   - 49c8055f6830
   - 4d511437b1e5
@@ -5735,6 +5773,7 @@ tools:
   - 200bd8e07e72
   - 2aa5b6b65197
   - 483e507c8d42
+  - 4d8b9375db34
   - 4f36f2d51d33
   - 6d042c96aceb
   - 8ad23dfdaabb
@@ -5751,6 +5790,7 @@ tools:
   - 3b5b54ed6392
   - 3ed8e85f4f4c
   - 41dbf4d162a2
+  - 4f0a91489083
   - 699b025bac5e
   - 77919cc3618e
   - 9110539fa171
@@ -5768,6 +5808,7 @@ tools:
   - 333c4b2f2581
   - 5ae69a0a33bf
   - 5fb461d15c31
+  - 716982c12090
   - 8f4b98b0f9a9
   - 9b383d429659
   - dd9988943f53
@@ -5787,6 +5828,7 @@ tools:
   - 8c1ac76d7063
   - 9f0578013f9b
   - a4a413dcc59d
+  - a800ef844e7a
   - b289857588f9
   - b41ccd496b49
   - c8a6f89921dc
@@ -5799,6 +5841,7 @@ tools:
   - 40b33e101621
   - 492c1c966a22
   - 5308ca68ef3d
+  - 6bf0770eae8b
   - 7babd8a46fe0
   - 9939786dd9c9
   - a9050bffb50c
@@ -5819,6 +5862,7 @@ tools:
   - 450605e43e25
   - b4e780e93c91
   - b75f87deaa15
+  - ba600c2d72fd
   - beb5b5917d2f
   - d6af18556a1b
   - ec91f79c59bb
@@ -5838,6 +5882,7 @@ tools:
   - bb9e080ae77b
   - d5c24ac2da6e
   - e285920f8585
+  - ea21c032a3d6
   - eec0210589b3
   - fc95dd19713a
   tool_panel_section_label: HiCExplorer
@@ -5855,6 +5900,7 @@ tools:
   - b599d3000966
   - b8755bb5bc56
   - ea8fb5e899e8
+  - fa5e82e614f5
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicsummatrices
   owner: bgruening
@@ -5862,6 +5908,7 @@ tools:
   - 1d6af10874d5
   - 2a57fc28ef3a
   - 36dfa2825a59
+  - 38aea89a4bfa
   - 5aa5ef83f975
   - 759f6bb1432f
   - 86958f9bec1b
@@ -5895,6 +5942,7 @@ tools:
   - 9667ab8e2085
   - a4b4bb07ed14
   - ae9cc6dbfaca
+  - bd1847a27657
   - c7ee75442b80
   - dc25d1f9927b
   - f36828ebdc54
@@ -5912,6 +5960,7 @@ tools:
   - 619805cff065
   - 662109a754b5
   - ad32b4b3d438
+  - b77ae5db681c
   - cef9fb4ece1c
   - f011486cbaaa
   tool_panel_section_label: HiCExplorer
@@ -6212,6 +6261,7 @@ tools:
   - 27d750de596d
   - 27f0ed5cbd33
   - 8f821f9b8567
+  - c7c5538015c7
   tool_panel_section_label: Mapping
 - name: fgbio_findswitchbackreads
   owner: iuc
@@ -6757,21 +6807,25 @@ tools:
   owner: iuc
   revisions:
   - 234d4c746598
+  - b06496bef436
   tool_panel_section_label: Metagenomic Analysis
 - name: savont_export
   owner: iuc
   revisions:
+  - 7767b7c81b3c
   - a146ad17b450
   tool_panel_section_label: Metagenomic Analysis
 - name: savont_classify
   owner: iuc
   revisions:
   - 7a0bb4fa217c
+  - c99180cfe74a
   tool_panel_section_label: Metagenomic Analysis
 - name: savont_asv
   owner: iuc
   revisions:
   - a3a9fa415258
+  - c7e66d5c2971
   tool_panel_section_label: Metagenomic Analysis
 - name: taxonomy_filter_refseq
   owner: iuc
@@ -7723,6 +7777,7 @@ tools:
   owner: iuc
   revisions:
   - 0a3caad1554a
+  - 2168984584b5
   - 2c6f204ae1b9
   - 30d4702cdba6
   - 372361b7e1fd
@@ -7745,6 +7800,7 @@ tools:
   - 02a3a550751a
   - 0ae93aa4f8fe
   - 1faea6e8c92b
+  - 2a780211e10e
   - 368cb4bef9d8
   - 76b57044069d
   - 8165eab19456
@@ -8794,6 +8850,7 @@ tools:
   - 05e819a6ad33
   - 0689d28fecdf
   - 6b517dc161e4
+  - 764a077e97c9
   - 7b382efabb98
   - 99ff9221182c
   - afee33334a63
@@ -8813,6 +8870,7 @@ tools:
   - 751a48b741a8
   - 8317c7dc6407
   - 8428eb03a349
+  - 8b054494336b
   - b5a4fe78028c
   - dbf5571a8140
   tool_panel_section_label: Metagenomic Analysis
@@ -8824,6 +8882,7 @@ tools:
   - 5e8ea336ead1
   - 88854bdaaa93
   - a72b974c98a2
+  - b36a0b32caa4
   - c72b50829c03
   - dcc81bfe5f6a
   - df699bc58313
@@ -8842,6 +8901,7 @@ tools:
   - 68d2cd0be567
   - a490494875c7
   - a6f004bc73bf
+  - c34c60fc8364
   - fd17362def4f
   tool_panel_section_label: Metagenomic Analysis
 - name: semibin_generate_sequence_features
@@ -8852,6 +8912,7 @@ tools:
   - 0ae1a2636de5
   - 1d060adc8057
   - 40ffba87bbcf
+  - 5005f0ab1591
   - 517069eeb0d5
   - 8642283f3eba
   - 86a178be0780
@@ -8869,6 +8930,7 @@ tools:
   - 3215ab8a94de
   - 43df7a4c33a2
   - '487368001920'
+  - 747593e083eb
   - 8b77643cf479
   - 8cff6eaec767
   tool_panel_section_label: Metagenomic Analysis
@@ -10879,10 +10941,10 @@ tools:
   - 521bcbb5aa16
   - 56de4ac77c41
   - 5c9cb302c242
-  - 6b057f78526e
   - a3c79d2b1041
   - aedf555ab7d5
   - ce13bea1e11e
+  - d0187823667b
   - d39f16771b62
   - e74df764bfd9
   - f5f86d7506d5
@@ -11489,26 +11551,27 @@ tools:
 - name: rptools_rpviz
   owner: iuc
   revisions:
-  - 754f968a7503
+  - 1119a34586c8
   tool_panel_section_label: Other Tools
 - name: rptools_rpreport
   owner: iuc
   revisions:
-  - 06ff631411c8
+  - 9f09d40df4d0
   tool_panel_section_label: Other Tools
 - name: rptools_rpranker
   owner: iuc
   revisions:
-  - 9a352680a0c0
+  - 43f8146496ea
   tool_panel_section_label: Other Tools
 - name: rptools_rpfba
   owner: iuc
   revisions:
-  - 000ced88c97e
+  - d8867f01437b
   tool_panel_section_label: Other Tools
 - name: rptools_rpextractsink
   owner: iuc
   revisions:
+  - e5aef3a9ed5a
   - e6bdc3c0709b
   tool_panel_section_label: Other Tools
 - name: straindesign_simulate_deletion
@@ -14547,6 +14610,7 @@ tools:
   - 379014a57491
   - 4009b2de324d
   - 707023fa62fe
+  - 7a2b61080088
   - 7a6655aa6eb2
   - 8623710d083c
   - 87d9511249cf
@@ -14578,6 +14642,7 @@ tools:
   - cfc3f5a57dc6
   - d0a337ddf062
   - d9ae58b926fc
+  - f62458f27e34
   - fb9e030ffae4
   tool_panel_section_label: Single-cell
 - name: anndata_inspect
@@ -14589,6 +14654,7 @@ tools:
   - 286a24ac079c
   - 39e945f0b2c1
   - 3a9aee9e3551
+  - 3b71f2175163
   - 688357ad5e61
   - 6f0d0c784f09
   - 70f5f1fee692
@@ -14605,6 +14671,7 @@ tools:
   owner: iuc
   revisions:
   - 0ef28c0963c8
+  - 1776f874d8ae
   - 19592ec717ef
   - 3d748954434b
   - 4000634ece52
@@ -14644,11 +14711,11 @@ tools:
 - name: modify_loom
   owner: iuc
   revisions:
-  - 03a479581820
   - 0ee9395e1eb2
   - 27f120c69246
   - 4b0adaa31c95
   - 4c9fa3c63d9e
+  - 594213ddb0a9
   - 59be31ac9dc3
   - 70228646a181
   - 7784821452ac
@@ -14746,6 +14813,7 @@ tools:
   - 6f83f8fd381f
   - 77b91b9bdf52
   - 795751257d82
+  - a708e07294be
   - a84a73471be7
   - aaa5da8e73a9
   - ac8e59e87ce3
@@ -14779,6 +14847,7 @@ tools:
   - d636ce5cde16
   - e62673c32a5d
   - fc0321c000a3
+  - fdb54cb7b2d4
   tool_panel_section_label: Single-cell
 - name: scanpy_inspect
   owner: iuc
@@ -14788,6 +14857,7 @@ tools:
   - 3081ff5c84a3
   - 3282f998ed6a
   - 3b5ef3b00cdd
+  - 4d68f9b44905
   - 5c3ebe2adc77
   - 5d2e17328afe
   - 5e9171dc8244
@@ -14811,6 +14881,7 @@ tools:
   - 2b6498d4c8c6
   - 3bcd5445cd7a
   - 4766556db52c
+  - 48b7224d2067
   - 56c0d4acef02
   - 630d61ab26ed
   - 7b9fafe32c86
@@ -14840,6 +14911,7 @@ tools:
   - 4bfb75bb7c8e
   - 5a5468c0d26f
   - 6adf98e782f3
+  - 6e2994f0005e
   - 6f5349dd5c49
   - 7647e5cd1b8b
   - 7f478b3258ec
@@ -14874,6 +14946,7 @@ tools:
   - bf2017df9837
   - c65fce500915
   - d18e7a6e5cd4
+  - f1cc1472b29a
   - f2f6c703da06
   - fe8f16c594ec
   tool_panel_section_label: Single-cell
@@ -17531,6 +17604,7 @@ tools:
   - 5e17337dc708
   - 87479914868f
   - a9a78a68d6c8
+  - ad55354a01d6
   - eddd9befb66d
   - ff2269d615d9
   tool_panel_section_label: Virology
