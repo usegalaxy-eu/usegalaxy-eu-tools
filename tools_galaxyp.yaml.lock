@@ -786,6 +786,7 @@ tools:
   - 915684c37b11
   - a5d785af0ad8
   - ca799a7246e7
+  - fb71174ea1cb
   tool_panel_section_label: Proteomics
 - name: openms_ticcalculator
   owner: galaxyp
@@ -925,6 +926,7 @@ tools:
   owner: galaxyp
   revisions:
   - 047020d9012f
+  - 0a7c4901f342
   - 28828e8d9045
   - 2e1951e63cce
   - 3787addbb8e1
@@ -1883,6 +1885,7 @@ tools:
   owner: galaxyp
   revisions:
   - 0819fd9da302
+  - 4581ae664fed
   - 585f8235da7e
   - b889cb83a9e1
   - f918cb7aefd5
@@ -2476,6 +2479,7 @@ tools:
   revisions:
   - 3f82f558cde6
   - 4540857b40e0
+  - bd1522d8577e
   - ffaa31744458
 - name: pmultiqc
   owner: galaxyp
@@ -2502,15 +2506,45 @@ tools:
   revisions:
   - f4dadc6bb072
   tool_panel_section_label: Proteomics
+- name: mhcquant_comet_xcorr_alias
+  owner: galaxyp
+  revisions:
+  - 9410fb1c6334
+  tool_panel_section_label: Proteomics
+- name: mhcquant_feature_names_to_extra
+  owner: galaxyp
+  revisions:
+  - 81d0c89c4e25
+  tool_panel_section_label: Proteomics
 - name: mhcquant_ionannotator
   owner: galaxyp
   revisions:
   - ebb68922cd36
   tool_panel_section_label: Proteomics
+- name: mhcquant_multiqc
+  owner: galaxyp
+  revisions:
+  - de6d0b4debbe
+  tool_panel_section_label: Proteomics
 - name: ms2rescore
   owner: galaxyp
   revisions:
   - 301747c4a4d5
+  tool_panel_section_label: Proteomics
+- name: ms2rescore_idxml
+  owner: galaxyp
+  revisions:
+  - 7cd3b1258452
+  tool_panel_section_label: Proteomics
+- name: chromatogram_extractor
+  owner: galaxyp
+  revisions:
+  - 6ed1ef9d3e53
+  tool_panel_section_label: Proteomics
+- name: summarize_results
+  owner: galaxyp
+  revisions:
+  - 09b07ed36fbb
   tool_panel_section_label: Proteomics
 - name: openms_proteomicslfq
   owner: galaxyp
@@ -2575,22 +2609,23 @@ tools:
 - name: quantmsrescoring_transfer_learning
   owner: galaxyp
   revisions:
-  - 8a757d5a2d77
+  - b23c5d8e45b4
   tool_panel_section_label: Proteomics
 - name: quantmsrescoring_spectrum2feature
   owner: galaxyp
   revisions:
-  - 74805de9c3cb
+  - 6c034d2dbae3
   tool_panel_section_label: Proteomics
 - name: quantmsrescoring_psm_feature_clean
   owner: galaxyp
   revisions:
-  - 8bb8dbb955bc
+  - 7d8ed4e929ad
   tool_panel_section_label: Proteomics
 - name: quantmsrescoring_msrescore2feature
   owner: galaxyp
   revisions:
   - 230a7e3b2b0c
+  - '608284553893'
   tool_panel_section_label: Proteomics
 - name: quantmsutils_checksamplesheet
   owner: galaxyp
