@@ -908,6 +908,11 @@ tools:
   revisions:
   - c09eba7a47ee
   tool_panel_section_label: Annotation
+- name: serovar_detector
+  owner: iuc
+  revisions:
+  - f213e4057d47
+  tool_panel_section_label: Annotation
 - name: sexdeterrmine
   owner: iuc
   revisions:
@@ -1065,6 +1070,11 @@ tools:
   revisions:
   - 6bda75357089
   tool_panel_section_label: Metagenomic Analysis
+- name: staphsum
+  owner: iuc
+  revisions:
+  - fc8a20bdcb37
+  tool_panel_section_label: Annotation
 - name: taffy_view
   owner: iuc
   revisions:
@@ -4867,10 +4877,10 @@ tools:
 - name: fastq_dl
   owner: iuc
   revisions:
-  - 123a40edeed1
   - 3f1ee30e39e9
   - 41635d6d4738
   - 5e7401777990
+  - 98ddb3f87e92
   - e3750180320b
   tool_panel_section_label: Get Data
 - name: gdcwebapp
@@ -11971,6 +11981,71 @@ tools:
   - caa7f7b72916
   - ddeb2d3ab617
   tool_panel_section_label: Phylogenetics
+- name: hyphy3_walrus
+  owner: iuc
+  revisions:
+  - 46f433f489f8
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_slac
+  owner: iuc
+  revisions:
+  - 59d3e473ee81
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_relax
+  owner: iuc
+  revisions:
+  - c65a7f1104c3
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_prime
+  owner: iuc
+  revisions:
+  - f0276af9f1d6
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_meme
+  owner: iuc
+  revisions:
+  - 70bcca48f252
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_jointalign
+  owner: iuc
+  revisions:
+  - 4d65e851d3d7
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_gard
+  owner: iuc
+  revisions:
+  - 2506fe59786d
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_fubar
+  owner: iuc
+  revisions:
+  - 047c98740890
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_fel
+  owner: iuc
+  revisions:
+  - 8971ff9456fd
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_dfel
+  owner: iuc
+  revisions:
+  - 0969aab0e065
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_cfel
+  owner: iuc
+  revisions:
+  - b949c8b4d52e
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_busted
+  owner: iuc
+  revisions:
+  - f56240a723f5
+  tool_panel_section_label: Phylogenetics
+- name: hyphy3_absrel
+  owner: iuc
+  revisions:
+  - 8aa4755fe677
+  tool_panel_section_label: Phylogenetics
 - name: hyphy_absrel
   owner: iuc
   revisions:
@@ -14557,6 +14632,7 @@ tools:
   owner: iuc
   revisions:
   - 165c19938b7d
+  - 436f26ec64b4
   tool_panel_section_label: Single-cell
 - name: sccellfie_plotting
   owner: iuc
