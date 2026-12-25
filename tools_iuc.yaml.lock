@@ -241,10 +241,16 @@ tools:
   revisions:
   - f30568505180
   tool_panel_section_label: Annotation
+- name: crispresso2
+  owner: iuc
+  revisions:
+  - f5f518bf68ea
+  tool_panel_section_label: Annotation
 - name: damageprofiler
   owner: iuc
   revisions:
   - a6219ca26cbf
+  - a8cffbd0826f
   tool_panel_section_label: Annotation
 - name: dashing2_wsketch
   owner: iuc
@@ -11733,6 +11739,7 @@ tools:
   - 495a4173006f
   - 56e104999978
   - 640d3af5d833
+  - 7e05cbb74bed
   - bfe57d6e0c4c
   - c16dbe4e2db2
   - d8362a868940
@@ -12826,11 +12833,13 @@ tools:
   - 9b99159b2b23
   - a8addd4fb60a
   - c5dd4f86d981
+  - d7941edde0b6
   tool_panel_section_label: Proteomics
 - name: proteinortho_clustering
   owner: iuc
   revisions:
   - 0be284f6abf4
+  - 771e7ea31738
   - 91f9cd6e87db
   - df7bc3430253
   tool_panel_section_label: Proteomics
@@ -12848,6 +12857,7 @@ tools:
   - a5f63a373c22
   - a87f7278b4ee
   - b183a90fe278
+  - c133dcacb40a
   - d5e4450964f8
   - e2a8e134e928
   tool_panel_section_label: Proteomics
@@ -12859,6 +12869,7 @@ tools:
   - 2e0e9c418a85
   - 387d3633cade
   - 46ea3b22a4c1
+  - 524e841b8e6c
   - 8e27ee06aea4
   - 9b67a50799e9
   - 9efd3645d0c4
@@ -12912,6 +12923,7 @@ tools:
   - bf675f34b056
   - c19b16e5729c
   - c1a4b5f3b432
+  - c613db78c442
   - ca7fced90f71
   - d2aaac19f42f
   - dc0f5512911c
@@ -14525,6 +14537,7 @@ tools:
 - name: cramino
   owner: iuc
   revisions:
+  - 0170fb13297d
   - 59a8ff289ddc
   - 63e6efc2b344
   - 88f50c5c8ae4
@@ -14609,7 +14622,7 @@ tools:
   owner: iuc
   revisions:
   - 0d3296677452
-  - 2acc36906ba5
+  - 0ffbb481a289
   - 2adfc39ffbac
   - ad593d73a014
   - b6e4986ba918
@@ -14659,6 +14672,26 @@ tools:
   - 165c19938b7d
   - 436f26ec64b4
   tool_panel_section_label: Single-cell
+- name: sainsc_preprocess
+  owner: iuc
+  revisions:
+  - f18c792f6878
+  tool_panel_section_label: Single-cell
+- name: sainsc_plot
+  owner: iuc
+  revisions:
+  - e7677683357d
+  tool_panel_section_label: Single-cell
+- name: sainsc_io
+  owner: iuc
+  revisions:
+  - a101e0ffce46
+  tool_panel_section_label: Single-cell
+- name: sainsc_celltype
+  owner: iuc
+  revisions:
+  - fd2b63e47daa
+  tool_panel_section_label: Single-cell
 - name: sccellfie_plotting
   owner: iuc
   revisions:
@@ -14685,6 +14718,16 @@ tools:
   - 5c9b16bdbd5e
   - 9e80ebd12099
   - d70139524747
+  tool_panel_section_label: Single-cell
+- name: scvi_spatial
+  owner: iuc
+  revisions:
+  - cbad67cc5521
+  tool_panel_section_label: Single-cell
+- name: scvi_integrate
+  owner: iuc
+  revisions:
+  - a4a638703e7f
   tool_panel_section_label: Single-cell
 - name: snapatac2_network
   owner: iuc
@@ -14957,6 +15000,7 @@ tools:
   - 38db3fef7aad
   - 49ce1315722c
   - 4d8f983cd751
+  - 5062f1f80b16
   - 635795e8e2d4
   - 6acb08931836
   - 6f83f8fd381f
@@ -14991,6 +15035,7 @@ tools:
   - 8cb783c81905
   - 92a189c299d4
   - a03ff8633507
+  - a35ebdeda226
   - a97abb8cd15b
   - b409c2486353
   - d636ce5cde16
@@ -15002,6 +15047,7 @@ tools:
   owner: iuc
   revisions:
   - 18262103fa61
+  - 1d105764045b
   - 27c054e8d949
   - 3081ff5c84a3
   - 3282f998ed6a
@@ -15029,6 +15075,7 @@ tools:
   - 146ae5d70b47
   - 2b6498d4c8c6
   - 3bcd5445cd7a
+  - 43b0a4171145
   - 4766556db52c
   - 48b7224d2067
   - 56c0d4acef02
@@ -15059,6 +15106,7 @@ tools:
   - 40812a65a78b
   - 4bfb75bb7c8e
   - 5a5468c0d26f
+  - 6521c3fcd57c
   - 6adf98e782f3
   - 6e2994f0005e
   - 6f5349dd5c49
@@ -15091,6 +15139,7 @@ tools:
   - 9fb627495ec2
   - a39040ae0a38
   - a89ee42625ad
+  - bcb7d5f1ed60
   - be0d45c46e97
   - bf2017df9837
   - c65fce500915
